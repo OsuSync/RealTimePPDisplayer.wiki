@@ -7,3 +7,7 @@ Now there are methods which output support:
 * text
 * wpf
 * mmf (MemoryMapFile for obs-plugin using,[Details](https://github.com/KedamaOvO/RealTimePPDisplayer/wiki/How-to-setup-obs-plugins-when-you-are-playing-osu!-fullscrren))
+
+
+![](https://puu.sh/yYomN/d5fec7d9e5.png)
+![](https://puu.sh/yYorq/3e4deec284.png)
