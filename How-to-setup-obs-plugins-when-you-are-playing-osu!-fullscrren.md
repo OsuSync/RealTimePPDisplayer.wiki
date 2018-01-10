@@ -1,0 +1,9 @@
+How to use MMF?
+
+>  1. nstall obs-text-rtpp-mmf to OBS (20.1.3).
+>  2. Add TextGDIPlusMMF to scene.
+>  3. Right click TextGDIPlusMMF,select Properties.
+>  4. Find Memory mapping file name,input rtpp.(if tourney is enable,input rtpp{id}, e.g. rtpp0)
+>  5. Add mmf to OutputMethods in config.ini, save config.ini.
+
+Memory mapping file name = 内存映射文件名 = 記憶體對應檔案 = MMF.Name
