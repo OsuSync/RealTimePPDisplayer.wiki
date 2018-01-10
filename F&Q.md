@@ -30,7 +30,7 @@
 
 *   **Q**:Whyyyyyyy I fee...eel llaaaaaagggg?<br>
     **A**:Maaaayybe yourrrr cooompputterrr cannt prroceess hvearyyyy caculatioooon.Yoouu hhhave to sseeet `ListenInterval` annnd increease valuuue in sectionnn `OsuRTDataProvider.SettingIni`.
-    >   In fact calculating pp is heavy work because of pasing and read data,
+    >   In fact calculating pp is heavy work because of pasing beatmap and reading data,
     In our branchmark test:<br> 
     >   (ListenInterval=100 , CPU = i7-4960hq)
     >   * combo=500,CPU=0.6% ± 0.2%
