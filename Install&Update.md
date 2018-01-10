@@ -6,8 +6,8 @@
 
 ## Sync Plugin Internal Downloader(request Sync2.15 or later)
 > 1. Start Sync program;
-> 2. input "plugins install OsuRTDataProvider",restart.
-> 3. input "plugins install RealTimePPDisplayer",restart.
+> 2. input `plugins install OsuRTDataProvider`,restart.
+> 3. input `plugins install RealTimePPDisplayer`,restart.
 > 4. Enjoy~ :D
 
 # Update
@@ -15,4 +15,4 @@
 > just see Install->Manual Operation.
 
 ## Sync Plugin Internal Updater(request Sync2.15 or later)
-> input "plugins  update",restart
+> input`plugins  update`,restart
