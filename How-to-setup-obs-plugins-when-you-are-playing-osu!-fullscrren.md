@@ -7,3 +7,5 @@ How to use MMF?
 >  5. Add **mmf** to **OutputMethods** in **config.ini**, save config.ini.
 
 Memory mapping file name = 内存映射文件名 = 記憶體對應檔案 = MMF.Name
+>![](https://puu.sh/yYoeJ/7e5d3dc153.png)
+>![](https://puu.sh/yYojo/6723be9ae2.png)
