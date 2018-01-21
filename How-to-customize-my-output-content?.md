@@ -6,6 +6,8 @@ rtpp rtpp_aim rtpp_speed rtpp_acc fcpp fcpp_aim fcpp_speed fcpp_acc maxpp maxpp_
 HitCount Format Arguments:
 combo maxcombo fullcombo n300 n100 n50 nmiss
 
+if you want to newline,just type "\n" directly.
+
 e.g
 ```
 PPFormat=RT:${rtpp_acc}+${rtpp_speed}+${rtpp_aim}=${rtpp}pp\nFC:${fcpp_aim}+${fcpp_speed}+${fcpp_acc}=${fcpp}pp\nMAX:${maxpp_aim}+${maxpp_speed}+${maxpp_acc}=${maxpp}pp
