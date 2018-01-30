@@ -1,6 +1,5 @@
-For customizing your output content,your RealtimePPDisplayer must be 1.2.1 or latest.And then you have to edit settings in config.ini following those steps:
+For customizing your output content,your RealtimePPDisplayer must be 1.2.1 or latest.And then you have to edit some settings in config.ini following those steps:
 
-**Warning:those args maybe calculate pp more times,if your CPU not well,don't take a lot. LOL**
 PPFormat Available Arguments:
 * rtpp 
 * rtpp_aim
@@ -14,6 +13,9 @@ PPFormat Available Arguments:
 * maxpp_aim 
 * maxpp_speed 
 * maxpp_acc
+![](https://puu.sh/zcXtL/907f37449e.png)
+![](https://puu.sh/zcXww/8d554933f1.png)
+![](https://puu.sh/zcXzw/09ac23272a.png)
 
 HitCount Format Arguments:
 * combo 
@@ -23,6 +25,7 @@ HitCount Format Arguments:
 * n100 
 * n50 
 * nmiss
+![](https://puu.sh/zcXFe/d3d1604d83.png)
 
 if you want to newline,just type "\n" directly.
 
