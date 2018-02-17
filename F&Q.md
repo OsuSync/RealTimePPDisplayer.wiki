@@ -24,7 +24,7 @@
 
 *   **Q**:Why I/OBS can't see/update PP GUI-Window displayer when I play osu! fullscreen?<br>
     **A**:Because of OS rendering `execusive mode`,it can't `display/update` when osu! is `fullscreen`
-    > * If osu! is fullscreen and you want to see,there is no way to make displayer likes HUD of osu!.
+    > * If osu! is fullscreen and you want to see,[here](https://osu.ppy.sh/forum/t/697214) you want.
     > * If osu! is boardless fullscreen and you want to see,please set `Topmost=True` and set `BackgroundColor=00000000`.
     > * If osu! is fullscreen and you want to show it to OBS,please use text-mode or mmf-mode,[Details](https://github.com/KedamaOvO/RealTimePPDisplayer/wiki/How-to-setup-obs-plugins-when-you-are-playing-osu!-fullscrren)
 
