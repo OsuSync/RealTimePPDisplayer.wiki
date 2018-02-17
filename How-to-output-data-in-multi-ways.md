@@ -6,6 +6,7 @@ For example I want to output data to text file and Window-GUI(wpf):
 Now there are methods which output support:
 * text
 * wpf
+* [ingame](https://osu.ppy.sh/forum/t/697214)
 * mmf (MemoryMapFile for obs-plugin using,[Details](https://github.com/KedamaOvO/RealTimePPDisplayer/wiki/How-to-setup-obs-plugins-when-you-are-playing-osu!-fullscrren))
 
 
