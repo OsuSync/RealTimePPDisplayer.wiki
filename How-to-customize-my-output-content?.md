@@ -52,3 +52,9 @@ ${pow(rtpp,2)@0}pp => 528529pp
 Growth: ${rtpp-last_rtpp+set(last_rtpp,rtpp)@2}pp => Growth: 0.6pp
 ```
 
+<details>
+  <summary>Easter Egg</summary>
+  Objects Per Second: ${set(t,300)+set(time,getTime())+set(h,n300+n100+n50+nmiss)+set(dh,h-lh)+set(dt,time-lt)+set(ct,max(0,lerp(ct+dt,0,f)))+set(ch,max(0,lerp(ch+dh,0,f)))+set(f,clamp(floor(ct/t),0,1))+set(lch,lerp(lch,lerp(lch,ch,0.4),f))+set(dst,lch/(t/1000))+dst+set(lh,h)+set(lt,time)@0}
+</details>
+
+
