@@ -18,4 +18,10 @@ Normally RTPP only support output PPFormat/HitCountFormat to other displayers/ta
 * owo , Now you can use IngameOverlay and other MMF reader for displaying your mmf output.<br>
 [**OBS mmf plugin setup**](https://github.com/OsuSync/RealTimePPDisplayer/wiki/How-to-setup-obs-plugins-when-you-are-playing-osu!-fullscrren)<br>
 [**IngameOverlay tutorial**](https://osu.ppy.sh/community/forums/topics/773429)
+
+
+IngameOverlay:
 ![](https://puu.sh/Diwoc/0d20cf4408.png)
+
+OBS mmf plugin:
+![](https://puu.sh/Diwzu/726c54583f.png)
