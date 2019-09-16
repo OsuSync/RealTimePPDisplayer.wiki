@@ -1,9 +1,9 @@
 ### Step1:
 
-type config, RealTimePPDisplayer -> Formatter -> rtppfmt-bp
+type config, RealTimePPDisplayer -> Formatter -> rtppfmt-bp -> Save -> Restart Sync
 ![](https://i.imgur.com/5UZ3aao.jpg)
 
-### Setp2 case 1 (check "By CuteSync Proxy"):
+### Step2 case 1 (check "By CuteSync Proxy"):
 
 1. download and install [PublicBotTransferPlugin](https://github.com/OsuSync/PublicBotTransferPlugin/releases)
 2. Restart Sync.
@@ -14,6 +14,10 @@ type config, RealTimePPDisplayer -> Formatter -> rtppfmt-bp
 ![](https://i.imgur.com/L77K7Ft.jpg)
 6. Now RTPP can get your own BP list via CuteSync.
 
-### Setp2 case 2 (uncheck "By CuteSync Proxy", use Osu!Api):
+### Step2 case 2 (uncheck "By CuteSync Proxy", use Osu!Api):
 uncheck "By CuteSync Proxy",and enter your Osu!Api.
 ![](https://i.imgur.com/7j5W1rK.jpg)
+
+## Step3
+Open "Format Editor", use ${rtbp}
+![](https://i.imgur.com/4HUdnuZ.jpg)
